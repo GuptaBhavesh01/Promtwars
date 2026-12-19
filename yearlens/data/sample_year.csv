@@ -1,0 +1,18 @@
+date,text,source_type,private
+2026-01-12,"Completed the first milestone and felt proud of the progress.",journal,false
+2026-02-08,"Several meetings left little uninterrupted time for project work.",journal,false
+2026-02-10,"Had six meetings and completed three project tasks.",project_log,false
+2026-03-05,"Finished the project milestone and felt relieved.",journal,false
+2026-03-09,"Back-to-back meetings made it difficult to concentrate.",journal,false
+2026-04-14,"Completed focused work early and felt productive.",journal,false
+2026-04-18,"Finished four planned tasks with no meetings recorded.",project_log,false
+2026-05-02,"Had several deadlines and felt overwhelmed.",journal,false
+2026-05-04,"Three deadlines were recorded for this week.",project_log,false
+2026-06-16,"Enjoyed collaborating with the team on the new project.",journal,false
+2026-07-11,"Work felt manageable and I had time to learn something new.",journal,false
+2026-08-19,"Several tasks were delayed while priorities changed.",project_log,false
+2026-09-07,"Completed the delayed tasks after priorities became clearer.",project_log,false
+2026-10-20,"Felt proud of the team's progress and the work we delivered.",journal,false
+2026-11-12,"Too many competing requests made it hard to decide what to do first.",journal,false
+2026-12-05,"Looking back, I am happy with the progress but want clearer priorities.",journal,false
+2026-12-10,"This is a private note that should be excluded by default.",journal,true
